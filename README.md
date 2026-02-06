@@ -6,13 +6,13 @@ A 7-agent AI team built on [OpenClaw](https://github.com/openclaw/openclaw) — 
 
 | Agent | Role | Specialty |
 |-------|------|-----------|
-| 🎯 **Echo** | Squad Lead | Day-to-day coordination, primary human interface |
-| 🔀 **Proxy** | Orchestrator | Complex multi-step tasks, delegation |
-| 🛠️ **Tech** | Builder | Coding, development, technical implementation |
-| 📚 **Yoda** | Scholar | Research, analysis, knowledge synthesis |
-| 🛡️ **Boba** | Sentinel | Monitoring, alerts, security |
-| 🔧 **Babu** | Fixer | Creative problem-solving, hacks, workarounds |
-| ⚠️ **Maul** | Operator | High-risk operations, edge cases |
+| 🎯 **Leader** | Squad Lead | Day-to-day coordination, primary human interface |
+| 🔀 **Orchestrator** | Orchestrator | Complex multi-step tasks, delegation |
+| 🛠️ **Builder** | Builder | Coding, development, technical implementation |
+| 📚 **Scholar** | Scholar | Research, analysis, knowledge synthesis |
+| 🛡️ **Sentinel** | Sentinel | Monitoring, alerts, security |
+| 🔧 **Fixer** | Fixer | Creative problem-solving, hacks, workarounds |
+| ⚠️ **Operator** | Operator | High-risk operations, edge cases |
 
 ## What They Can Do
 
@@ -40,7 +40,7 @@ A 7-agent AI team built on [OpenClaw](https://github.com/openclaw/openclaw) — 
 ┌─────────────────────────────────────────────────────────┐
 │                   OpenClaw Gateway                       │
 │  ┌──────┐ ┌──────┐ ┌──────┐ ┌──────┐ ┌──────┐ ┌──────┐ │
-│  │ Echo │ │Proxy │ │ Tech │ │ Yoda │ │ Boba │ │ Babu │ │
+│  │ Leader │ │Orchestrator │ │ Builder │ │ Scholar │ │ Sentinel │ │ Fixer │ │
 │  └──────┘ └──────┘ └──────┘ └──────┘ └──────┘ └──────┘ │
 └─────────────────────────────────────────────────────────┘
         │
@@ -127,15 +127,15 @@ See [`agents/`](./agents/) for examples.
 ~/.openclaw/
 ├── config.yaml          # Main OpenClaw config
 ├── agents/
-│   ├── main/           # Echo (primary agent)
+│   ├── main/           # Leader (primary agent)
 │   │   └── agent/
 │   │       └── SOUL.md
-│   ├── proxy/          # Proxy agent
-│   ├── tech/           # Tech agent
-│   ├── yoda/           # Yoda agent
-│   ├── boba/           # Boba agent
-│   ├── babu/           # Babu agent
-│   └── maul/           # Maul agent
+│   ├── proxy/          # Orchestrator agent
+│   ├── tech/           # Builder agent
+│   ├── yoda/           # Scholar agent
+│   ├── boba/           # Sentinel agent
+│   ├── babu/           # Fixer agent
+│   └── maul/           # Operator agent
 └── workspace/          # Shared workspace
     ├── AGENTS.md       # Agent instructions
     ├── SOUL.md         # Primary personality
@@ -189,4 +189,4 @@ MIT — do whatever you want with this.
 
 ---
 
-Built by [@jhammant](https://twitter.com/jhammant) with Clone Force 99 🎯
+Built by [@jhammant](https://twitter.com/jhammant) 

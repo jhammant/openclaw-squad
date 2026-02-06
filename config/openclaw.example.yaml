@@ -12,7 +12,7 @@ anthropic:
 
 # Discord configuration
 discord:
-  # Main agent (Echo)
+  # Main agent (Leader)
   main:
     token: ${DISCORD_MAIN_TOKEN}
     guildId: "YOUR_GUILD_ID"
@@ -26,59 +26,59 @@ discord:
 agents:
   # Primary agent
   main:
-    name: Echo
+    name: Leader
     model: anthropic/claude-sonnet-4-20250514
     discord:
-      token: ${DISCORD_ECHO_TOKEN}
+      token: ${DISCORD_LEADER_TOKEN}
     workspace: ~/.openclaw/workspace
     
   # Orchestrator
   proxy:
-    name: Proxy
+    name: Orchestrator
     model: anthropic/claude-sonnet-4-20250514
     discord:
-      token: ${DISCORD_PROXY_TOKEN}
-    workspace: ~/.openclaw/workspace-proxy
+      token: ${DISCORD_ORCHESTRATOR_TOKEN}
+    workspace: ~/.openclaw/workspace-orchestrator
     
   # Builder
   tech:
-    name: Tech
+    name: Builder
     model: anthropic/claude-sonnet-4-20250514
     discord:
-      token: ${DISCORD_TECH_TOKEN}
-    workspace: ~/.openclaw/workspace-tech
+      token: ${DISCORD_BUILDER_TOKEN}
+    workspace: ~/.openclaw/workspace-builder
     
   # Scholar
   yoda:
-    name: Yoda
+    name: Scholar
     model: anthropic/claude-sonnet-4-20250514
     discord:
-      token: ${DISCORD_YODA_TOKEN}
-    workspace: ~/.openclaw/workspace-yoda
+      token: ${DISCORD_SCHOLAR_TOKEN}
+    workspace: ~/.openclaw/workspace-scholar
     
   # Sentinel
   boba:
-    name: Boba
+    name: Sentinel
     model: anthropic/claude-sonnet-4-20250514
     discord:
-      token: ${DISCORD_BOBA_TOKEN}
-    workspace: ~/.openclaw/workspace-boba
+      token: ${DISCORD_SENTINEL_TOKEN}
+    workspace: ~/.openclaw/workspace-sentinel
     
   # Fixer
   babu:
-    name: Babu
+    name: Fixer
     model: anthropic/claude-sonnet-4-20250514
     discord:
-      token: ${DISCORD_BABU_TOKEN}
-    workspace: ~/.openclaw/workspace-babu
+      token: ${DISCORD_FIXER_TOKEN}
+    workspace: ~/.openclaw/workspace-fixer
     
   # Operator
   maul:
-    name: Maul
+    name: Operator
     model: anthropic/claude-sonnet-4-20250514
     discord:
-      token: ${DISCORD_MAUL_TOKEN}
-    workspace: ~/.openclaw/workspace-maul
+      token: ${DISCORD_OPERATOR_TOKEN}
+    workspace: ~/.openclaw/workspace-operator
 
 # Heartbeat configuration
 heartbeat:
