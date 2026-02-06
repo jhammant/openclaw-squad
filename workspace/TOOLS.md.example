@@ -1,0 +1,33 @@
+# TOOLS.md — Local Configuration Notes
+
+This file is for YOUR specifics — environment-specific settings, device names, preferences.
+
+## Examples
+
+### Email Accounts
+- Primary: (your main email)
+- Work: (work email if different)
+
+### Calendar
+- Primary calendar: 
+- Work calendar:
+- Shared calendars:
+
+### Devices/Services
+- Smart home: (device names, rooms)
+- Cameras: (names, locations)
+- SSH hosts: (aliases, IPs)
+
+### Preferences
+- TTS voice: 
+- Transport mode: (car/bike/public transit)
+- Default city: 
+
+### API Notes
+- Service-specific quirks
+- Rate limits to be aware of
+- Alternative endpoints
+
+---
+
+Add whatever helps you do your job. This is your cheat sheet.

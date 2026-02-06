@@ -1,0 +1,28 @@
+# Secrets - NEVER commit these
+*.secret
+*.key
+config.yaml
+openclaw.yaml
+credentials.json
+
+# API keys
+.env
+.env.*
+
+# Config files with real values
+~/.config/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Memory files (may contain personal data)
+memory/
+MEMORY.md
+
+# Node
+node_modules/

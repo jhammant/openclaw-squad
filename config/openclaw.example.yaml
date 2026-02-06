@@ -1,0 +1,104 @@
+# OpenClaw Configuration Example
+# Copy to ~/.openclaw/config.yaml and fill in your values
+# DO NOT commit this file with real API keys!
+
+# Model configuration
+model: anthropic/claude-sonnet-4-20250514
+# Options: anthropic/claude-sonnet-4-20250514, anthropic/claude-opus-4-5, openai/gpt-4o, etc.
+
+# API Keys (use environment variables in production)
+anthropic:
+  apiKey: ${ANTHROPIC_API_KEY}  # or paste key directly
+
+# Discord configuration
+discord:
+  # Main agent (Echo)
+  main:
+    token: ${DISCORD_MAIN_TOKEN}
+    guildId: "YOUR_GUILD_ID"
+    channels:
+      - id: "GENERAL_CHANNEL_ID"
+        name: general
+      - id: "BUILDER_CHANNEL_ID"
+        name: builder
+
+# Multi-agent setup
+agents:
+  # Primary agent
+  main:
+    name: Echo
+    model: anthropic/claude-sonnet-4-20250514
+    discord:
+      token: ${DISCORD_ECHO_TOKEN}
+    workspace: ~/.openclaw/workspace
+    
+  # Orchestrator
+  proxy:
+    name: Proxy
+    model: anthropic/claude-sonnet-4-20250514
+    discord:
+      token: ${DISCORD_PROXY_TOKEN}
+    workspace: ~/.openclaw/workspace-proxy
+    
+  # Builder
+  tech:
+    name: Tech
+    model: anthropic/claude-sonnet-4-20250514
+    discord:
+      token: ${DISCORD_TECH_TOKEN}
+    workspace: ~/.openclaw/workspace-tech
+    
+  # Scholar
+  yoda:
+    name: Yoda
+    model: anthropic/claude-sonnet-4-20250514
+    discord:
+      token: ${DISCORD_YODA_TOKEN}
+    workspace: ~/.openclaw/workspace-yoda
+    
+  # Sentinel
+  boba:
+    name: Boba
+    model: anthropic/claude-sonnet-4-20250514
+    discord:
+      token: ${DISCORD_BOBA_TOKEN}
+    workspace: ~/.openclaw/workspace-boba
+    
+  # Fixer
+  babu:
+    name: Babu
+    model: anthropic/claude-sonnet-4-20250514
+    discord:
+      token: ${DISCORD_BABU_TOKEN}
+    workspace: ~/.openclaw/workspace-babu
+    
+  # Operator
+  maul:
+    name: Maul
+    model: anthropic/claude-sonnet-4-20250514
+    discord:
+      token: ${DISCORD_MAUL_TOKEN}
+    workspace: ~/.openclaw/workspace-maul
+
+# Heartbeat configuration
+heartbeat:
+  enabled: true
+  intervalMinutes: 30
+  prompt: |
+    Read HEARTBEAT.md if it exists (workspace context). 
+    Follow it strictly. Do not infer or repeat old tasks from prior chats.
+    If nothing needs attention, reply HEARTBEAT_OK.
+
+# Cron jobs (examples)
+cron:
+  jobs: []
+  # Example:
+  # - name: "Morning briefing"
+  #   schedule:
+  #     kind: cron
+  #     expr: "30 6 * * 1-5"  # 6:30 AM weekdays
+  #     tz: Europe/London
+  #   payload:
+  #     kind: systemEvent
+  #     text: "Generate morning briefing"
+  #   sessionTarget: main
